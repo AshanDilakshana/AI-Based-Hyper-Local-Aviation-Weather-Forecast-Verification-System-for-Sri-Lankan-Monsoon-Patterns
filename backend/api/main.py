@@ -246,4 +246,6 @@ def get_retrain_status(task_id: str):
 if __name__ == "__main__":
     import uvicorn
 
+import utils.transport
+import utils.session
     uvicorn.run(app, host="0.0.0.0", port=8000)
