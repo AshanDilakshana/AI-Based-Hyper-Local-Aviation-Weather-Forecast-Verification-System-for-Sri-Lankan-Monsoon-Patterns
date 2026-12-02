@@ -125,4 +125,3 @@ Models/Temperature/gru_model/
 # Unused Random Forest scripts
 Models/Temperature/random_forest/eval_configs.py
 Models/Temperature/random_forest/train_Random_Forestl.py
-config.bat
