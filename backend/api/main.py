@@ -1,4 +1,3 @@
-import utils.session
 from fastapi import FastAPI
 import sys
 import os
@@ -107,7 +106,6 @@ def read_root():
 from fastapi import HTTPException
 from backend.mlops_retrainer.mlops_Wind_retrainer import run_wind_models_retraining
 from backend.api.routers.wind_router import load_Wind_models
-import utils.transport
 # ---------------------------------------------------------
 # (imash,sachiii,vijjj): Import your model loading functions here!
 # ---------------------------------------------------------
