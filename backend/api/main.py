@@ -1,4 +1,3 @@
-import utils.session
 import os
 import sys
 
@@ -247,5 +246,4 @@ def get_retrain_status(task_id: str):
 if __name__ == "__main__":
     import uvicorn
 
-import utils.transport
     uvicorn.run(app, host="0.0.0.0", port=8000)
